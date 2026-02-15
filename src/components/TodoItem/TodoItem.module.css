@@ -1,0 +1,189 @@
+.item {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  transition: box-shadow 0.15s, border-color 0.15s;
+  animation: fadeIn 0.2s ease-out;
+}
+
+.item:hover {
+  box-shadow: 0 2px 8px var(--color-shadow);
+}
+
+.item.selected {
+  border-color: var(--color-primary);
+  background: rgba(0, 122, 255, 0.04);
+}
+
+.item.completed .text {
+  text-decoration: line-through;
+  color: var(--color-text-tertiary);
+}
+
+.mainRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.selectBox {
+  margin-top: 3px;
+  width: 14px !important;
+  height: 14px !important;
+  opacity: 0.3;
+  transition: opacity 0.15s;
+}
+
+.item:hover .selectBox,
+.item.selected .selectBox {
+  opacity: 1;
+}
+
+.dragHandle {
+  cursor: grab;
+  color: var(--color-text-tertiary);
+  font-size: 16px;
+  line-height: 1;
+  user-select: none;
+  opacity: 0;
+  transition: opacity 0.15s;
+  padding: 2px 0;
+}
+
+.item:hover .dragHandle {
+  opacity: 1;
+}
+
+.dragHandle:active {
+  cursor: grabbing;
+}
+
+.checkBtn {
+  width: 22px;
+  height: 22px;
+  min-width: 22px;
+  border-radius: 50%;
+  border: 2px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: #fff;
+  transition: all 0.15s;
+  margin-top: 1px;
+}
+
+.checkBtn:hover {
+  border-color: var(--color-primary);
+}
+
+.checkBtn.checked {
+  background: var(--color-success);
+  border-color: var(--color-success);
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+}
+
+.text {
+  font-size: 15px;
+  word-break: break-word;
+  cursor: default;
+}
+
+.editInput {
+  width: 100%;
+  padding: 2px 6px;
+  font-size: 15px;
+  border: 1px solid var(--color-primary);
+  border-radius: var(--radius-sm);
+  background: var(--color-bg);
+  box-shadow: 0 0 0 3px rgba(0, 122, 255, 0.1);
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+  align-items: center;
+}
+
+.priority {
+  font-size: 11px;
+  font-weight: 600;
+  padding: 1px 8px;
+  border-radius: 10px;
+  color: #fff;
+}
+
+.priority_low { background: var(--color-priority-low); }
+.priority_medium { background: var(--color-priority-medium); }
+.priority_high { background: var(--color-priority-high); }
+.priority_urgent { background: var(--color-priority-urgent); }
+
+.dueDate {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+}
+
+.overdue {
+  color: var(--color-danger);
+  font-weight: 600;
+}
+
+.tag {
+  font-size: 11px;
+  padding: 1px 8px;
+  background: var(--color-bg-tertiary);
+  color: var(--color-text-secondary);
+  border-radius: 10px;
+}
+
+.subtaskBadge {
+  font-size: 12px;
+  color: var(--color-text-secondary);
+  padding: 1px 6px;
+  border-radius: var(--radius-sm);
+  transition: background 0.15s;
+}
+
+.subtaskBadge:hover {
+  background: var(--color-bg-tertiary);
+}
+
+.actions {
+  display: flex;
+  gap: 2px;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+
+.item:hover .actions {
+  opacity: 1;
+}
+
+.actionBtn {
+  padding: 4px 6px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  color: var(--color-text-tertiary);
+  transition: all 0.15s;
+}
+
+.actionBtn:hover {
+  background: var(--color-bg-tertiary);
+  color: var(--color-text);
+}
+
+.deleteBtn:hover {
+  color: var(--color-danger);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}

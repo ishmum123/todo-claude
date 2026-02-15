@@ -1,0 +1,100 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dragOver {
+  border-top: 2px solid var(--color-primary);
+  padding-top: 4px;
+}
+
+.empty {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--color-text-tertiary);
+}
+
+.emptyIcon {
+  font-size: 48px;
+  margin-bottom: 12px;
+}
+
+.emptyText {
+  font-size: 15px;
+}
+
+.bulkBar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  background: var(--color-bg-secondary);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-md);
+  flex-wrap: wrap;
+  animation: fadeIn 0.15s ease-out;
+}
+
+.bulkCount {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-right: 4px;
+}
+
+.bulkBtn {
+  padding: 4px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-light);
+  background: var(--color-surface);
+  color: var(--color-text-secondary);
+  transition: all 0.15s;
+}
+
+.bulkBtn:hover {
+  background: var(--color-surface-hover);
+  color: var(--color-text);
+}
+
+.bulkComplete {
+  color: var(--color-success);
+  border-color: var(--color-success);
+}
+
+.bulkComplete:hover {
+  background: var(--color-success);
+  color: #fff;
+}
+
+.bulkDelete {
+  color: var(--color-danger);
+  border-color: var(--color-danger);
+}
+
+.bulkDelete:hover {
+  background: var(--color-danger);
+  color: #fff;
+}
+
+.bulkMoveSelect {
+  padding: 4px 8px;
+  font-size: 13px;
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface);
+  color: var(--color-text-secondary);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

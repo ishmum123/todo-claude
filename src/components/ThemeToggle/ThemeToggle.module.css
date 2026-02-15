@@ -1,0 +1,24 @@
+.toggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: var(--radius-sm);
+  color: var(--color-text-secondary);
+  transition: background 0.15s, color 0.15s;
+  font-size: 13px;
+  width: 100%;
+}
+
+.toggle:hover {
+  background: var(--color-surface-hover);
+  color: var(--color-text);
+}
+
+.icon {
+  font-size: 16px;
+}
+
+.label {
+  font-size: 13px;
+}
